@@ -74,6 +74,7 @@ conectadas al mismo hecho.
 | Cantidad de Ventas | `COUNTROWS` sobre la tabla de hechos |
 | Ticket Promedio | División entre Ingreso Total y Cantidad de Ventas |
 | Comisión Total | `SUM` sobre `monto_comision` |
+| Ingreso Total (Pico, Valle, Actual) | `MAXX`/`MINX` sobre `ALL('dim_fecha'[Año-Mes])` para aislar el mes con mayor y menor ingreso, mostrando también el mes más reciente |
 
 **Bug encontrado:** al calcular Ingreso Total, `precio_venta` aparecía 
 en formato de texto. La causa fue que al corregir `porcentaje_comision` 
