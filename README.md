@@ -84,9 +84,11 @@ tipos de Power Query, lo que también afectó a `monto_comision` y
 correctos a las tres columnas.
 
 ### Medidas de participación (contexto de filtro)
-Participación de ingresos por tipo de propiedad, canal de venta y 
-segmento de cliente, usando `CALCULATE` junto con `ALL` para que el 
-denominador represente el ingreso total sin el filtro de esa categoría.
+| Medida | Lógica |
+|---|---|
+| Participación de ingresos por tipo de propiedad | `CALCULATE` + `ALL` sobre `tipo_propiedad`, denominador sin filtro de categoría |
+| Participación de ingresos por canal de venta | `CALCULATE` + `ALL` sobre `canal_venta`, denominador sin filtro de categoría |
+| Participación de ingresos por segmento de cliente | `CALCULATE` + `ALL` sobre `segmento_comprador`, denominador sin filtro de categoría |
 
 Se identificó que cada medida de participación solo produce resultados 
 variables cuando se analiza junto a su propia dimensión; combinada con 
