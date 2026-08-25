@@ -108,7 +108,7 @@ Validation: filtered by customer CUST00003, with 6 transactions between 2023 and
 
 ### Dataset
 
-The source data is embedded within this project's `.pbix` file. The `.pbix` file itself is not included directly in this repository due to file size; it's available here: [View on Google Drive](https://drive.google.com/drive/u/0/folders/1yZKqy-Fxr15GoRGT-bN7ZOmvw605wkn9)
+The source data is embedded within this project's `.pbix` file. The `.pbix` file itself is not included directly in this repository due to file size; it's available here: [View on Google Drive](https://drive.google.com/file/d/19oRrpHUP8oChtx3x_ZC1g_-RV7hY1ZWn/view?usp=drive_link)
 
 | Table | Description |
 |---|---|
